@@ -1,0 +1,11 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Compiled Rust verification binaries
+experiments/rust_behrend_verifier
+*.dSYM/
+
+# macOS metadata
+.DS_Store
